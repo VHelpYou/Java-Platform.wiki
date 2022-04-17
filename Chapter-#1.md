@@ -36,3 +36,28 @@ Java Command to verifying the Java is installed
 `java version "1.8.0_241"
 Java(TM) SE Runtime Environment (build 1.8.0_241-b26)
 Java HotSpot(TM) 64-Bit Server VM (build 25.241-b26, mixed mode)`
+
+### My First Java Program 
+1. Open any text Editor and type the below set of lines.<br/>
+```
+public class Hello 
+{
+   public static void main(String[] args) 
+  {
+    System.out.println("\n\n\n****************************************************");
+    System.out.println("**************************Hello Java !! ******************");
+    System.out.println("**********************************************************");
+  } 
+}
+```
+
+### Compile and Run Using Command Line interface 
+```
+cmd / terminal 
+go to root folder where the java file is created 
+use cd <dir path>
+javac Hello.java
+You should see the .class file created which is byte code 
+java Hello
+The above command print the Hello Java !! on the console.
+```
