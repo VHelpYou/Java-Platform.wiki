@@ -22,6 +22,15 @@
         1. Local variable
         2. Instance variable
         3. Static variable
+* ### DataTypes
+   * Data types specify the different sizes and values that can be stored in the variable.
+       1. Primitive data types: The primitive data types include boolean, char, byte, short, int, long, float, and double.
+       2. Non-primitive data types: The non-primitive data types include Classes, Interfaces, and Arrays. 
     
+        > <img width="783" alt="image" src="https://user-images.githubusercontent.com/19195479/163897685-c5c9db42-1916-41ea-a74b-89c58521e2b4.png">
+
+> <img width="794" alt="image" src="https://user-images.githubusercontent.com/19195479/163897768-e9777823-1d9f-4310-aadc-afd792ef6215.png">
+
+
 >  ## Unicodes 
 >  ## Operators and Keywords
