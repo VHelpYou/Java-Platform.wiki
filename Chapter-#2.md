@@ -32,8 +32,10 @@
 > <img width="794" alt="image" src="https://user-images.githubusercontent.com/19195479/163897768-e9777823-1d9f-4310-aadc-afd792ef6215.png">
 
 
-> Variable and Memory Representation 
-        - Bit Reporesentation of Number Negative number representation.
+>  ## Variables and storage 
+    
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/19195479/164130384-7800b243-ea19-4b43-8e20-349bea573e09.png">
+ 
 >  ## Operators and Keywords
  * Unary Operator,
  * Arithmetic Operator,
@@ -43,6 +45,6 @@
  * Logical Operator,
  * Ternary Operator and
  * Assignment Operator.
-> 
-<img width="786" alt="image" src="https://user-images.githubusercontent.com/19195479/164349390-a5a489de-8f9c-4b11-8482-280983b038d8.png">
 
+> 
+<img width="821" alt="image" src="https://user-images.githubusercontent.com/19195479/164145986-49e6ee82-e9c0-4960-8a80-011bff66e13f.png">
