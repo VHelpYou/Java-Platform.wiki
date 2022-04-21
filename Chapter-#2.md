@@ -49,5 +49,11 @@
 > 
 <img width="821" alt="image" src="https://user-images.githubusercontent.com/19195479/164145986-49e6ee82-e9c0-4960-8a80-011bff66e13f.png">
 
-Java Keywords
+> Java Keywords
+Java keywords are also known as reserved words. Keywords are particular words that act as a key to a code. These are predefined words by Java so they cannot be used as a variable or object name or class name.
+ ```class
+     int 
+     float
+     static
+     String```
 
