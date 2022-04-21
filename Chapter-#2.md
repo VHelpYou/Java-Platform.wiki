@@ -51,11 +51,11 @@
 
 > Java Keywords
 Java keywords are also known as reserved words. Keywords are particular words that act as a key to a code. These are predefined words by Java so they cannot be used as a variable or object name or class name.
- ```class
-     int 
-     float
-     static
-     String```
+ `class <br/>
+     int <br/>
+     float<br/>
+     static<br/>
+     String`
 
 > Useful Links
-*    [STS](https:\\spring.io\tools\)
+[STS](https://spring.io/tools)
