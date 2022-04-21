@@ -32,7 +32,8 @@
 > <img width="794" alt="image" src="https://user-images.githubusercontent.com/19195479/163897768-e9777823-1d9f-4310-aadc-afd792ef6215.png">
 
 
->  ## Unicodes 
+> Variable and Memory Representation 
+        - Bit Reporesentation of Number Negative number representation.
 >  ## Operators and Keywords
  * Unary Operator,
  * Arithmetic Operator,
@@ -42,3 +43,6 @@
  * Logical Operator,
  * Ternary Operator and
  * Assignment Operator.
+> 
+<img width="786" alt="image" src="https://user-images.githubusercontent.com/19195479/164349390-a5a489de-8f9c-4b11-8482-280983b038d8.png">
+
