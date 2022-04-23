@@ -33,17 +33,43 @@ It is the most basic statement among all control flow statements in Java. It eva
 Syntax of if statement is given below.
 
 ```
-  if(condition) {    
-  statement 1; //executes when condition is true   
+  if(condition) {
+  statement 1; //executes when condition is true
   }
-```    
+```
 ### if-else statement
 The if-else statement is an extension to the if-statement, which uses another block of code, i.e., else block. The else block is executed if the condition of the if-block is evaluated as false.
 ```
-if(condition) {    
-statement 1; //executes when condition is true   
-}  
-else{  
-statement 2; //executes when condition is false   
-}```  
+if(condition) {
+  statement 1; //executes when condition is true
+}
+else{
+  statement 2; //executes when condition is false
+}```
 
+
+### if-else-if ladder:
+The if-else-if statement contains the if-statement followed by multiple else-if statements. In other words, we can say that it is the chain of if-else statements that create a decision tree where the program may enter in the block of code where the condition is true. We can also define an else statement at the end of the chain.
+```
+if(condition 1) {
+  statement 1; //executes when condition 1 is true
+}
+else if(condition 2) {
+  statement 2; //executes when condition 2 is true
+}
+else {
+  statement 2; //executes when all the conditions are false
+}```
+
+### Nested if-statement
+In nested if-statements, the if statement can contain a if or if-else statement inside another if or else-if statement.
+```
+if(condition 1) {
+statement 1; //executes when condition 1 is true
+if(condition 2) {
+  statement 2; //executes when condition 2 is true
+}
+else{
+  statement 2; //executes when condition 2 is false
+}
+}```
