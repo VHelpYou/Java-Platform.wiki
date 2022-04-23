@@ -65,11 +65,89 @@ else {
 In nested if-statements, the if statement can contain a if or if-else statement inside another if or else-if statement.
 ```
 if(condition 1) {
-statement 1; //executes when condition 1 is true
+  statement 1; //executes when condition 1 is true
 if(condition 2) {
   statement 2; //executes when condition 2 is true
 }
 else{
   statement 2; //executes when condition 2 is false
 }
-}```
+}
+```
+## Switch Statement:
+In Java, Switch statements are similar to if-else-if statements. The switch statement contains multiple blocks of code called cases and a single case is executed based on the variable which is being switched. The switch statement is easier to use instead of if-else-if statements. It also enhances the readability of the program.
+
+Points to be noted about switch statement:
+
+* The case variables can be int, short, byte, char, or enumeration. String type is also supported since version 7 of Java
+* Cases cannot be duplicate
+* Default statement is executed when any of the case doesn't match the value of expression. It is optional.
+* Break statement terminates the switch block when the condition is satisfied.
+  It is optional, if not used, next case is executed.
+* While using switch statements, we must notice that the case expression will be of the same type as the variable. However, it will also be a constant value.
+The syntax to use the switch statement is given below.
+
+The syntax to use the switch statement is given below.
+
+```
+switch (expression){
+    case value1:
+     statement1;
+     break;
+    .
+    .
+    .
+    case valueN:
+     statementN;
+     break;
+    default:
+     default statement;
+}
+```
+## Loop Statements
+In programming, sometimes we need to execute the block of code repeatedly while some condition evaluates to true. However, loop statements are used to execute the set of instructions in a repeated order. The execution of the set of instructions depends upon a particular condition.
+
+In Java, we have three types of loops that execute similarly. However, there are differences in their syntax and condition checking time.
+
+* for loop
+* while loop
+* do-while loop
+Let's understand the loop statements one by one.
+
+### Java for loop
+In Java, for loop enables us to initialize the loop variable, check the condition, and increment/decrement in a single line of code. We use the for loop only when we exactly know the number of times, we want to execute the block of code.
+```
+for(initialization, condition, increment/decrement) {
+  //block of statements
+}
+```
+### Java while loop
+The while loop is also used to iterate over the number of statements multiple times. However, if we don't know the number of iterations in advance, it is recommended to use a while loop. Unlike for loop, the initialization and increment/decrement doesn't take place inside the loop statement in while loop.
+
+It is also known as the entry-controlled loop since the condition is checked at the start of the loop. If the condition is true, then the loop body will be executed; otherwise, the statements after the loop will be executed.
+```
+while(condition){
+  //looping statements
+}
+```
+### Java do-while loop
+The do-while loop checks the condition at the end of the loop after executing the loop statements. When the number of iteration is not known and we have to execute the loop at least once, we can use do-while loop.
+
+It is also known as the exit-controlled loop since the condition is not checked in advance. The syntax of the do-while loop is given below.
+```
+do
+{
+  //statements
+} while (condition);
+```
+## Jump Statements
+Jump statements are used to transfer the control of the program to the specific statements. In other words, jump statements transfer the execution control to the other part of the program. There are two types of jump statements in Java, i.e., break and continue.
+
+Java break statement
+As the name suggests, the break statement is used to break the current flow of the program and transfer the control to the next statement outside a loop or switch statement. However, it breaks only the inner loop in the case of the nested loop.
+
+The break statement cannot be used independently in the Java program, i.e., it can only be written inside the loop or switch statement.
+``` break;```
+## Java continue statement
+Unlike break statement, the continue statement doesn't break the loop, whereas, it skips the specific part of the loop and jumps to the next iteration of the loop immediately.
+``` continue; ```
