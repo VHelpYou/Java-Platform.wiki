@@ -26,6 +26,26 @@ Apart from these concepts, there are some other terms which are used in Object-O
   Any entity that has state and behavior is known as an object. For example, a chair, pen, table, keyboard, bike, etc. It can be physical or logical.
   An Object can be defined as an instance of a class. An object contains an address and takes up some space in memory.
 
+### Java static keyword
+The static keyword in Java is used for memory management mainly. We can apply static keyword with variables, methods, blocks and nested classes. The static keyword belongs to the class than an instance of the class.
+  * Variable (also known as a class variable)
+  * Method (also known as a class method)
+  * Block
+  * Nested class
+
+<img width="879" alt="image" src="https://user-images.githubusercontent.com/19195479/164988277-5078e9ad-64d4-4b55-9b10-01a0bd0986cd.png">
+
+### this keyword in Java
+ There can be a lot of usage of Java this keyword. In Java, this is a reference variable that refers to the current object.
+
+ <img width="493" alt="image" src="https://user-images.githubusercontent.com/19195479/164988673-02a3a2f6-9418-4217-9109-2da4639cd7e6.png">
+    
 ## Inheritance
   When one object acquires all the properties and behaviors of a parent object, it is known as inheritance. It provides code reusability. It is used to achieve runtime polymorphism.
-  
+
+## Polymorphism
+If one task is performed in different ways, it is known as polymorphism. For example: to convince the customer differently, to draw something, for example, shape, triangle, rectangle, etc.
+In Java, we use method overloading and method overriding to achieve polymorphism.
+
+## Abstraction
+Hiding internal details and showing functionality is known as abstraction. For example phone call, we don't know the internal processing.
