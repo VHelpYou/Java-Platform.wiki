@@ -151,3 +151,11 @@ The break statement cannot be used independently in the Java program, i.e., it c
 ## Java continue statement
 Unlike break statement, the continue statement doesn't break the loop, whereas, it skips the specific part of the loop and jumps to the next iteration of the loop immediately.
 ``` continue; ```
+
+## Assignment 
+    * Why Switch and case statement expression evaluates to multiple  case after it finds the first match.
+    * Write a program to print binary representation of given number of base 10
+        * example if inout is 10 then result should be 1010
+        * Hint is use if else branching and any loop to achieve the logic.
+
+  
