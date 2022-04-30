@@ -54,7 +54,9 @@ In Java, we use method overloading and method overriding to achieve polymorphism
 ## Abstraction
 Hiding internal details and showing functionality is known as abstraction. For example phone call, we don't know the internal processing.
 
-#Object Interactions:
+## Abstract Class and Interfaces 
+
+## Object Interactions:
 An application contains many objects. One object interacts with another object by invoking methods on that object. It is also referred to as Method Invocation. See the diagram below.
 
 <img width="742" alt="image" src="https://user-images.githubusercontent.com/19195479/166116209-c9aa54a6-cd24-4478-8f51-e2c545edab78.png">
