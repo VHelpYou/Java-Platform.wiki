@@ -39,6 +39,10 @@ The static keyword in Java is used for memory management mainly. We can apply st
  There can be a lot of usage of Java this keyword. In Java, this is a reference variable that refers to the current object.
 
  <img width="493" alt="image" src="https://user-images.githubusercontent.com/19195479/164988673-02a3a2f6-9418-4217-9109-2da4639cd7e6.png">
+
+## Scope and Access Modifiers 
+
+<img width="850" alt="image" src="https://user-images.githubusercontent.com/19195479/166118113-02a51f8f-8888-4b22-8e93-06dcc2990a30.png">
     
 ## Inheritance
   When one object acquires all the properties and behaviors of a parent object, it is known as inheritance. It provides code reusability. It is used to achieve runtime polymorphism.
@@ -49,3 +53,10 @@ In Java, we use method overloading and method overriding to achieve polymorphism
 
 ## Abstraction
 Hiding internal details and showing functionality is known as abstraction. For example phone call, we don't know the internal processing.
+
+#Object Interactions:
+An application contains many objects. One object interacts with another object by invoking methods on that object. It is also referred to as Method Invocation. See the diagram below.
+
+<img width="742" alt="image" src="https://user-images.githubusercontent.com/19195479/166116209-c9aa54a6-cd24-4478-8f51-e2c545edab78.png">
+
+
