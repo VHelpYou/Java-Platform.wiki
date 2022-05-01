@@ -75,4 +75,8 @@ They convert primitive data types into objects.
 
 <img width="736" alt="image" src="https://user-images.githubusercontent.com/19195479/166166167-f44481f6-01c0-4fec-a30c-080b67922cbd.png">
 
+## Arguments PassBy Reference and Pass By Value
+There is only call by value in java, not call by reference. If we call a method passing a value, it is known as call by value. The changes being done in the called method, is not affected in the calling method.
+
+
 
