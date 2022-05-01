@@ -61,4 +61,18 @@ An application contains many objects. One object interacts with another object b
 
 <img width="742" alt="image" src="https://user-images.githubusercontent.com/19195479/166116209-c9aa54a6-cd24-4478-8f51-e2c545edab78.png">
 
+# Misc concepts of OPPS 
+## Wrapper Classes in Java
+A Wrapper class is a class whose object wraps or contains primitive data types. 
+When we create an object to a wrapper class, it contains a field and in this field, 
+we can store primitive data types. In other words, we can wrap a primitive value into a wrapper class object. 
+
+They convert primitive data types into objects. 
+1.  Objects are needed if we wish to modify the arguments passed into a method (because primitive types are passed by value).
+2.  The classes in java.util package handles only objects and hence wrapper classes help in this case also.
+3.  Data structures in the Collection framework, such as ArrayList and Vector, store only objects (reference types) and not primitive types.
+4.  An object is needed to support synchronization in multithreading.
+
+<img width="736" alt="image" src="https://user-images.githubusercontent.com/19195479/166166167-f44481f6-01c0-4fec-a30c-080b67922cbd.png">
+
 
