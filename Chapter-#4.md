@@ -78,5 +78,12 @@ They convert primitive data types into objects.
 ## Arguments PassBy Reference and Pass By Value
 There is only call by value in java, not call by reference. If we call a method passing a value, it is known as call by value. The changes being done in the called method, is not affected in the calling method.
 
+##Object Cloning in Java
+The object cloning is a way to create exact copy of an object. The clone() method of Object class is used to clone an object.
+
+The java.lang.Cloneable interface must be implemented by the class whose object clone we want to create. If we don't implement Cloneable interface, clone() method generates CloneNotSupportedException.
+
+
+
 
 
