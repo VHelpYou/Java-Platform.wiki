@@ -46,6 +46,19 @@ Thread object
 ## Thread Pools in Java
 A thread pool reuses previously created threads to execute current tasks and offers a solution to the problem of thread cycle overhead and resource thrashing.
 
+## Synchronization in Java
+Multi-threaded programs may often come to a situation where multiple threads try to access the same resources and finally produce erroneous and unforeseen results.
+There are 2 Ways to handle this problem
+1. Synchronized block
+2. Synchronized Method
+
+```
+synchronized(sync_object)
+{
+   // Access shared variables and other
+   // shared resources
+}
+```
 
 REF
 https://www.baeldung.com/java-executor-service-tutorial
