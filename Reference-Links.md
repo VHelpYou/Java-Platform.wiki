@@ -1,0 +1,7 @@
+1. [Git Commands](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+1. [Git Bash](https://git-scm.com/downloads)
+1. [Eclipse Plugin for Git ](https://www.eclipse.org/egit/)
+1. [Git eclipse Plugin Ref](https://www.pixelstech.net/article/1539420590-Install-and-configure-git-plugin-in-Eclipse)
+1. [Maven](https://maven.apache.org/)
+1. [Log4J](https://logging.apache.org/log4j/2.x/)
+1. [Maven Repository](https://mvnrepository.com/artifact/log4j/log4j/1.2.5)
